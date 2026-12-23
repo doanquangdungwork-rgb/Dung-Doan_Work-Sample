@@ -314,6 +314,7 @@ body{position:relative;z-index:1;isolation:isolate;overflow-x:clip!important;bac
 .tool-card:hover .tool-icon{transform:translateY(-7px) rotate(0);border-color:#54baff;background:rgba(235,248,255,.24);box-shadow:0 16px 28px rgba(27,102,166,.16),0 0 18px rgba(82,190,245,.15),inset 0 1px 0 rgba(255,255,255,.66)}
 .tool-card[data-tool="spss"] .tool-icon img{clip-path:circle(49% at 50% 50%)}
 .tool-card[data-tool="illustrator"] .tool-icon img,.tool-card[data-tool="lightroom"] .tool-icon img{width:82%;height:82%}
+.tool-card[data-tool="canva"] .tool-icon img{width:82%;height:82%}
 .tool-card[data-tool="vercel"] .tool-icon img{width:84%;height:65%}
 .tools-scroll-hint{display:flex;align-items:center;justify-content:space-between;margin-top:clamp(25px,5vh,50px);color:#72a4cf;font:9px 'DM Mono',monospace;letter-spacing:.09em}
 .tools-scroll-hint span:last-child{color:#3787cc}
